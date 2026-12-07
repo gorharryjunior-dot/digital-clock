@@ -1,0 +1,1 @@
+function updateClock(){const now=new Date();document.querySelector("#time").textContent=now.toLocaleTimeString();document.querySelector("#date").textContent=now.toLocaleDateString(undefined,{weekday:"long",year:"numeric",month:"long",day:"numeric"});}updateClock();setInterval(updateClock,1000);
